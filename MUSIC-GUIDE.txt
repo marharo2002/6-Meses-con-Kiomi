@@ -1,0 +1,76 @@
+GUÍA DE MÚSICA · 6 MESES
+=========================
+24 recuerdos · 16 canciones distintas. Primeros siete recuerdos conservados; recuerdos 08–24 usan los nueve audios nuevos. Las pistas compartidas continúan sin reiniciarse.
+
+01 · El día que por fin te conocí
+    So High School — Taylor Swift · desde 0:42
+    assets/music/music-01.mp3
+02 · Nuestra primera película
+    I Knew It, I Knew You — Taylor Swift · desde 1:12
+    assets/music/music-02.mp3
+03 · Dormir contigo
+    Me Gustas Natural — Eladio Carrión ft. Rels B · desde 0:24
+    assets/music/music-03.mp3
+04 · Mascarillas juntos
+    Dancing With Our Hands Tied — Taylor Swift · desde 1:27
+    assets/music/music-04.mp3
+05 · Las primeras flores
+    Especial — Eladio Carrión · desde 0:11
+    assets/music/music-05.mp3
+06 · Pedacitos de ti
+    Sweet Nothing — Taylor Swift · desde 0:42
+    assets/music/music-06.mp3
+07 · Nuestra dinner date
+    King of My Heart — Taylor Swift · desde 0:34
+    assets/music/music-07.mp3
+08 · Las flores que tenía pendientes
+    invisible string — Taylor Swift
+    assets/music/music-09.mp3
+09 · Tu Taylor y tú
+    Enchanted (Taylor’s Version) — Taylor Swift
+    assets/music/music-10.mp3
+10 · Nuestra cabina de fotos
+    Enchanted (Taylor’s Version) — Taylor Swift
+    assets/music/music-10.mp3
+11 · Nuestro primer Buldak juntos
+    Enchanted (Taylor’s Version) — Taylor Swift
+    assets/music/music-10.mp3
+12 · Dormiditos en llamada
+    cómo dormiste? — Rels B
+    assets/music/music-11.mp3
+13 · Salchipapas y nuggets
+    Lover — Taylor Swift
+    assets/music/music-12.mp3
+14 · Un besito para ti
+    Lover — Taylor Swift
+    assets/music/music-12.mp3
+15 · Cinnamoroll, nuestro hijo
+    Lover — Taylor Swift
+    assets/music/music-12.mp3
+16 · Un corazón de bíceps
+    100 Conmigo — Eladio Carrión
+    assets/music/music-13.mp3
+17 · Una cita para el postre
+    100 Conmigo — Eladio Carrión
+    assets/music/music-13.mp3
+18 · Tu tallarín saltado y mi ramen
+    100 Conmigo — Eladio Carrión
+    assets/music/music-13.mp3
+19 · Otro ramito para mi amor
+    YOKO — Álvaro Díaz
+    assets/music/music-14.mp3
+20 · Popeyes juntitos
+    YOKO — Álvaro Díaz
+    assets/music/music-14.mp3
+21 · Se te cayó el celular
+    YOKO — Álvaro Díaz
+    assets/music/music-14.mp3
+22 · Compartiendo nuestra música
+    G O D D E S S — Omar Courtz
+    assets/music/music-15.mp3
+23 · ¿Y nuestra película?
+    The Archer — Taylor Swift
+    assets/music/music-16.mp3
+24 · Nuestro 7 de diciembre
+    Daylight — Taylor Swift
+    assets/music/music-17.mp3
